@@ -1,0 +1,13 @@
+[project]
+name = "spark-data-reconciliation-framework"
+version = "0.1.0"
+description = "Config-driven PySpark framework for comparing legacy and target data platforms during migration."
+requires-python = ">=3.10"
+dependencies = ["pyspark>=3.5.0"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

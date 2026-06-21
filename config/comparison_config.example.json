@@ -1,0 +1,33 @@
+{
+  "join_key": ["case_num", "sup_ref", "dob"],
+  "compare_fields": [
+    "soft_del",
+    "insolv",
+    "amount",
+    "case_num_norm_cmp",
+    "sup_ref",
+    "dob"
+  ],
+  "legacy": {
+    "kind": "mainframe",
+    "column_aliases": {
+      "PLAINTIFF": "legacy_case_id",
+      "CAMERA_NB": "legacy_image_ref",
+      "DOB": "legacy_dob",
+      "SOFT_DEL_ID": "legacy_soft_delete",
+      "INSOLV_IN": "legacy_insolvency",
+      "INSUR_IN": "legacy_insurance"
+    }
+  },
+  "target": {
+    "kind": "docdb",
+    "column_aliases": {
+      "case_num": "claim_number",
+      "sup_refs": "support_refs",
+      "dob": "customer_dob",
+      "soft_del_in": "soft_delete_flag",
+      "insolv_in": "insolvency_flag",
+      "insurance_in": "insurance_flag"
+    }
+  }
+}

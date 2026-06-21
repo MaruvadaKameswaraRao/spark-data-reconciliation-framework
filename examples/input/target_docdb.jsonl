@@ -1,0 +1,3 @@
+{"claim_number":"ABC-123","support_refs":"123459678","customer_dob":"1980-01-01","soft_delete_flag":"N","insolvency_flag":"N","insurance_flag":"Y","amount":"100.00"}
+{"claim_number":"ABC-124","support_refs":"123459679","customer_dob":"1981-02-02","soft_delete_flag":"N","insolvency_flag":"Y","insurance_flag":"N","amount":"250.00"}
+{"claim_number":"ABC-125","support_refs":"123459680","customer_dob":"1982-03-03","soft_delete_flag":"N","insolvency_flag":"N","insurance_flag":"N","amount":"400.00"}

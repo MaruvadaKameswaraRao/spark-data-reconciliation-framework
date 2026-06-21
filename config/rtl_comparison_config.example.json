@@ -1,0 +1,37 @@
+{
+    "join_key": [
+        "case_num",
+        "sup_ref",
+        "dob"
+    ],
+    "compare_fields": [
+        "soft_del",
+        "insolv",
+        "amount",
+        "case_num_norm_cmp",
+        "sup_ref",
+        "dob"
+    ],
+    "expin": {
+        "kind": "mainframe",
+        "column_aliases": {
+            "PLAINTIFF": "asset_case_id",
+            "CAMERA_NB": "asset_image_ref",
+            "DOB": "asset_dob",
+            "SOFT_DEL_ID": "asset_soft_delete",
+            "INSOLV_IN": "asset_insolvency",
+            "INSUR_IN": "asset_insurance"
+        }
+    },
+    "docdb": {
+        "kind": "docdb",
+        "column_aliases": {
+            "case_num": "claim_number",
+            "sup_refs": "support_refs",
+            "dob": "customer_dob",
+            "soft_del_in": "soft_delete_flag",
+            "insolv_in": "insolvency_flag",
+            "insurance_in": "insurance_flag"
+        }
+    }
+}
